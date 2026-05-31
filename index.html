@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Grading App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Student Grading Application</h1>
+  
+  <form id="gradeForm">
+    <label for="studentName">Name:</label>
+    <input type="text" id="studentName" required>
+    
+    <label for="studentMark">Mark (0–100):</label>
+    <input type="number" id="studentMark" min="0" max="100" required>
+    
+    <button type="submit">Submit</button>
+  </form>
+  
+  <div id="result"></div>
+  
+  <h2>Submitted Students</h2>
+  <ul id="studentList"></ul>
+  
+  
+  <script src="script.js"></script>
+</body>
+</html>
